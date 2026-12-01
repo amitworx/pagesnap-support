@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest an idea or improvement for PageSnap.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the idea! Please search [existing issues](https://github.com/amitworx/pagesnap-support/issues) first. If someone has already asked for it, add a 👍 there instead of opening a duplicate.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What would you like to do?
+      description: Describe the task or problem, not only the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could PageSnap do it?
+      description: Optional. Any idea for how it might work.

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: PageSnap support page
+    url: https://builtbyamit.com/pagesnap-support/
+    about: How to use PageSnap, answers to common questions, and capture limitations.
+  - name: Privacy policy
+    url: https://builtbyamit.com/pagesnap-privacy/
+    about: How PageSnap handles your data (everything stays on your device).
