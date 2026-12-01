@@ -4,7 +4,7 @@ This is the public support space for **PageSnap**, a browser extension for Chrom
 
 Use this repository's [Issues](https://github.com/amitworx/pagesnap-support/issues) to report a bug, ask a question, or suggest a feature.
 
-- **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/pagesnap/gcdbabdbncljhpfgfkfhlhplkacehjba)
+- **Install:** [Get PageSnap for Chrome](https://chromewebstore.google.com/detail/pagesnap/gcdbabdbncljhpfgfkfhlhplkacehjba) · [Get PageSnap for Edge](https://microsoftedge.microsoft.com/addons/detail/ofpbmfgddodojcioihjhpjbbbkcjlghd)
 - **Project page:** <https://builtbyamit.com/projects/pagesnap/>
 - **Support page:** <https://builtbyamit.com/pagesnap-support/>
 - **Privacy policy:** <https://builtbyamit.com/pagesnap-privacy/>
